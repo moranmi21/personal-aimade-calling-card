@@ -1,13 +1,15 @@
 Hello! Hi!
 
-This is an AI-generated experiment/personal calling card made with v0 and vercel.app, showing and starting my work with the world of generative AI and LLMs.
+Disclaimer:
+This is an AI-generated experiment/personal calling card made with v0 and vercel.app.
 
 It is simple, readable, and clean. I also have a dark-mode toggle for those who do not want to blasted by a wall of white light late at night.
 
-I am planning to make a personal calling card/website on neocities/nekoweb/carrd by hand in the future without the use of LLMs as well as other personal projects. 
-(To me, AIs should be used as a tool, not as a crutch/replace thinking altogether because struggling is part of the process of making something fulfilling)
+This will be the first and only time i'll use something like v0 and vercel. My future personal projects will be all be done without LLMs/genAI.
 
-I guess this project here also shows that I may become more active here and/or move my things to cod3b*rg
+(To me, AIs should be used as a tool like removing backgrounds from images, not as a crutch or a replacement for thinking altogether because struggling is part of the process of making something fulfilling)
 
-adios
+-# In all honestly, I made this to show that I can use LLMs/AI generators for jobs
+
+adios, i'm gonna (re)start my actually personal website
 -michael
